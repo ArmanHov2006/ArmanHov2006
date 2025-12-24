@@ -49,16 +49,6 @@ I'm <b>Arman</b> — a curious Computer Science student from 🇦🇲 <b>Armenia
 
 ---
 
-<h2 align="left">💻 Featured Projects</h2>
-
-<p align="left">
-🧩 <b>Task Manager API</b> — A RESTful API built with FastAPI that manages users, tasks, and authentication.<br>
-🔐 <b>Login System (Node.js)</b> — Simple authentication backend with JWT and MongoDB.<br>
-🧠 <b>Mini AI Projects</b> — Experimenting with Python and APIs to understand the building blocks of AI systems.
-</p>
-
----
-
 <h2 align="left">📫 Connect with Me</h2>
 
 <p align="left">
