@@ -1,11 +1,10 @@
 ## Arman Hovhannisyan
 
-CS student in Canada. I build agents, and then I build the things that prove the agents work.
+Computer Science student at U of T Mississauga, in the UTM Co-op Internship Program.
+I mostly write Python backend code. I'm interested in systems that keep working when parts of them fail.
 
-**Now:** evaluation judgment — how you tell a real capability gain from a measurement artifact. Cohen's kappa, bootstrap CIs, held-out vs tuned-on scoring, and what a judge does *not* prove.
+Looking for a 12- or 16-month co-op starting May 2027.
 
-- **[action-agent-owned](https://github.com/ArmanHov2006/action-agent-owned)** — an agent that acts, a judge that proves the agent's answer, and a harness that proves the judge.
-- **[gpu-kernels-owned](https://github.com/ArmanHov2006/gpu-kernels-owned)** — ten CUDA kernels from scratch, each measured against a CPU reference and plotted against the roofline.
-- **[sentinel-pro](https://github.com/ArmanHov2006/sentinel-pro)** — open-source AI security gateway: prompt-injection defense, PII detection, multi-provider routing.
-
-Everything in a `-owned` repo was written line by line, autocomplete off.
+- [judge-reliability](https://github.com/ArmanHov2006/judge-reliability): a Playwright web agent with an LLM judge, and a script that compares the judge's verdicts with saved labels.
+- [action-agent-owned](https://github.com/ArmanHov2006/action-agent-owned): a tool-calling agent, and a separate judge that checks numbers in Python before asking an LLM.
+- [sentinel](https://github.com/ArmanHov2006/sentinel): an LLM gateway in front of OpenAI with PII detection, rate limiting, a response cache and a circuit breaker.
